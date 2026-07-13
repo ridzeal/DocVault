@@ -1,0 +1,11 @@
+services:
+  doc-vault:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - doc-vault-data:/data
+    restart: unless-stopped
+
+volumes:
+  doc-vault-data:
